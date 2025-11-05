@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>MPG Calculator</title>
+  <link rel="icon" href="assets/logo.svg">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="wrap">
+    <header class="header">
+      <img src="assets/logo.svg" alt="MPG Calculator logo" class="logo" />
+      <div class="titles">
+        <h1>MPG Calculator</h1>
+        <p class="subtitle">Compute miles per gallon quickly and clearly</p>
+      </div>
+    </header>
+
+    <section class="card">
+      <form id="mpgForm" novalidate>
+        <div class="field">
+          <label for="miles">Miles traveled</label>
+          <input type="number" id="miles" name="miles" inputmode="decimal" placeholder="e.g., 325.5" min="0" step="any" required />
+          <small class="hint">Enter the distance you drove.</small>
+        </div>
+
+        <div class="field">
+          <label for="gallons">Gallons used</label>
+          <input type="number" id="gallons" name="gallons" inputmode="decimal" placeholder="e.g., 10.2" min="0.000001" step="any" required />
+          <small class="hint">Fuel consumed for that distance.</small>
+        </div>
+
+        <div class="actions">
+          <button type="submit" class="btn primary">Calculate MPG</button>
+          <button type="reset" class="btn ghost">Clear</button>
+        </div>
+      </form>
+
+      <output id="result" class="result" aria-live="polite">Enter values and hit <b>Calculate</b>.</output>
+    </section>
+
+    <footer class="footer">
+      <p>Made for class — no external libraries.</p>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
